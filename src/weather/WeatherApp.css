@@ -1,0 +1,69 @@
+.weatherContainer {
+  width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background: linear-gradient(to bottom, rgb(50, 127, 50), rgb(195, 174, 13));
+  border-radius: 8px;
+}
+
+.searchContainer {
+  display: flex;
+  margin: 20px 0;
+  width: 100%;
+  gap: 0.5em;
+}
+.searchInput {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  text-transform: capitalize;
+}
+.searchButton {
+  padding: 10px 20px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 0 4px 4px 0;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.imgIcon {
+  display: block;
+  margin: 5em auto;
+  width: 250px;
+}
+
+.tempreture {
+  display: flex;
+  font-size: 3em;
+  justify-content: center;
+  align-items: center;
+}
+
+.city {
+  display: flex;
+  font-size: 2em;
+  justify-content: center;
+  align-items: center;
+}
+
+.infoContainer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2em;
+}
+
+.infoSubContainer {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+.infoIcon {
+  display: flex;
+  align-items: left;
+  font-size: 1.5em;
+  gap: 0.5em;
+}
